@@ -1,0 +1,6 @@
+{
+  "name": "MMEC Business Management System",
+  "description": "Professional and streamlined business management system for Maqbool Mughal Engineering Company (MMEC) featuring Bill Management, Customer Data, Customer Reports, Vendor Data, and Company Status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
